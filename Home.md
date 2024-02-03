@@ -70,3 +70,15 @@ Frequently Asked Questions about the ASMV Module project.
 
 ## Contact and Support
 Details on how to get in touch for support, feedback, or inquiries.
+
+## Distributors and Partners
+
+### Official Distributors
+https://www.pilgrim-technology.com/
+https://www.hexadrone.fr/
+https://www.shift.lt/en/
+
+### Supporting Partners
+https://www.pilgrim-technology.com/
+
+
