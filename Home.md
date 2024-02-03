@@ -18,6 +18,7 @@ Welcome to the ASMV Module Project Wiki! Here you'll find comprehensive informat
 - [Troubleshooting](#troubleshooting)
 - [Community and Contributions](#community-and-contributions)
 - [FAQ](#faq)
+- [Distributors and Partners](#Distributors-and-Partners)
 - [Contact and Support](#contact-and-support)
 
 ## Introduction
@@ -68,9 +69,6 @@ Information on how users can contribute to the project, community guidelines, an
 ## FAQ
 Frequently Asked Questions about the ASMV Module project.
 
-## Contact and Support
-Details on how to get in touch for support, feedback, or inquiries.
-
 ## Distributors and Partners
 
 ### Official Distributors
@@ -81,4 +79,5 @@ https://www.shift.lt/en/
 ### Supporting Partners
 https://www.pilgrim-technology.com/
 
-
+## Contact and Support
+Details on how to get in touch for support, feedback, or inquiries.
