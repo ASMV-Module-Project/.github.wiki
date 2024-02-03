@@ -67,7 +67,11 @@ Common issues and their solutions, FAQs, and troubleshooting tips.
 Information on how users can contribute to the project, community guidelines, and collaboration opportunities.
 
 ## FAQ
+
 Frequently Asked Questions about the ASMV Module project.
+
+https://github.com/ASMV-Module-Project/.github/wiki/QnA
+
 
 ## Distributors and Partners
 
